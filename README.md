@@ -12,6 +12,7 @@ Answers to open problems in mathematics, found with AI. Each result comes with i
 | [Scaled sums of coin flips](results/scaled-coin-flips/) | Questions 3 and 4 of [arXiv:1607.03036](https://arxiv.org/abs/1607.03036) (S. Ghosh, T. M. Liggett and R. Pemantle) | Question 3: yes, for every ratio between 0 and 1. Question 4: not checked | No. A separate AI† has checked and validated this proof |
 | [Quotients of expansive actions of the Heisenberg group](results/heisenberg-expansive-quotients/) | Problem 5.26 of [arXiv:1502.06243](https://arxiv.org/abs/1502.06243) (D. Lind and K. Schmidt) | No | No. A separate AI† has checked and validated this proof |
 | [Splitting the real line into three everywhere isomorphic pieces](results/real-line-three-pieces/) | The Question in Section 1 of [arXiv:2303.11532](https://arxiv.org/abs/2303.11532) (G. Ervin) | Yes, the theorem | No |
+| [Equidistant points in the l1 sum of two Euclidean spaces](results/equidistant-points-l1-sum/) | A question of R. Karasev, recorded as open in [arXiv:1811.04783](https://arxiv.org/abs/1811.04783) (A. Lin) | Yes, the theorem | No |
 
 † GPT-6.3 Astra (OpenAI). Each result's own page records the audit.
 
@@ -42,4 +43,4 @@ Corrections are welcome, and so are pointers to earlier work: please [open an is
 
 ## License
 
-Unless a result's folder says otherwise, code (including Lean files) is under the Apache License 2.0, see [`LICENSE`](LICENSE). Papers and other text are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The repositories linked above have their own license files.
+Unless a result's folder says otherwise, code (including Lean files) is under the Apache License 2.0, see [`LICENSE`](LICENSE). Papers and other text are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The files in `results/equidistant-points-l1-sum/lean/FixedPointTheorems/` are copyright harfe, under the MIT License. The repositories linked above have their own license files.
