@@ -1,0 +1,40 @@
+# Open problems
+
+Answers to open problems in mathematics, found with AI. Each result comes with its paper or proof and a plain statement of how far it has been checked.
+
+## Results
+
+| Result | Question | Checked in Lean | Reviewed by a human expert |
+|---|---|---|---|
+| [A two-generated simple group of spread one](https://github.com/purritolover/spread-one-simple-group) | Question 3.3 of [arXiv:2210.09635](https://arxiv.org/abs/2210.09635) (S. Harper) | Yes, the theorem | No |
+| [Unions of congruent stadiums](https://github.com/purritolover/perimeter-area-overlapping-copies) | Question 4.8 of [arXiv:1402.5452](https://arxiv.org/abs/1402.5452) (V. Kiss and Z. Vidnyánszky) | No | No |
+| [2-homogeneous colourings of cubic graphs](https://github.com/purritolover/two-homogeneous-cubic) ([paper](https://hexagonmath.org/2612.08707v1)) | Problems 5.1 and 5.2 of [arXiv:2511.02892](https://arxiv.org/abs/2511.02892) (B. Lužar and R. Soták) | Yes, both theorems | No |
+
+These three have their own repositories. Later results will be in this one, each in its own folder under `results/`.
+
+## What the columns mean
+
+- **Checked in Lean** means that the [Lean](https://lean-lang.org/) proof assistant accepts a complete proof of the stated theorem, with no gaps (`sorry`) and only Lean's three standard axioms. The checks were run within this project. We do not know of anyone outside it who has repeated one. Lean does not check the sentences of a paper, that the formal statement says what was meant, or whether a result is new.
+- **Reviewed by a human expert** means that a mathematician in the field has read the proof and found it correct. "No" means that we know of no such review.
+
+We search for earlier answers before we list a result, but a search can miss one.
+
+## How this is made
+
+August Norman directs the project and chooses which questions to pursue. Claude (Anthropic) finds the proofs and writes the papers, Lean files and scripts. Each result's own page says who did what, including any other AI model that took part.
+
+## Corrections
+
+Corrections are welcome, and so are pointers to earlier work: please [open an issue](https://github.com/purritolover/open-problems/issues) and say which result it is about.
+
+## Layout
+
+| Path | What it is |
+|---|---|
+| `results/<name>/` | one folder per result, with its paper, proof, check scripts and Lean files |
+| [`template/`](template/) | the starting page for a new result |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | how results are added and what each folder contains |
+
+## License
+
+Unless a result's folder says otherwise, code (including Lean files) is under the Apache License 2.0, see [`LICENSE`](LICENSE). Papers and other text are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The repositories linked above have their own license files.
