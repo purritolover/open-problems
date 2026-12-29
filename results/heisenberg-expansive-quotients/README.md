@@ -12,13 +12,15 @@ The proof is in [`paper.pdf`](paper.pdf) (5 pages).
 
 - **Lean:** not checked.
 - **Human review:** No human mathematician has reviewed the proof, as far as we know.
-- **AI review:** A separate session of the same AI model tried to break the proof and found no error.
+- **AI review:**
+  - A separate session of the same AI model tried to break the proof and found no error.
+  - A different model, OpenAI's GPT-6.3 Astra, audited the complete proof as it stood at commit [`adc8332`](https://github.com/purritolover/open-problems/commit/adc8332) and found no gap. It did not assess whether the result is new. The only changes to the paper since then are two details in the proof of Proposition 7, which the audit suggested spelling out, and the description of the audit.
 - **Published theorems it relies on:** the proof quotes these without proving them.
   - Chung and Li's description of expansive actions in terms of modules (Theorem 3.1 of [arXiv:1103.1567](https://arxiv.org/abs/1103.1567)).
   - P. Hall's theorem that the group rings of polycyclic groups are noetherian.
   - Leptin and Poguntke's theorem (1979) that discrete nilpotent groups are rigidly symmetric.
 - **Sources we could not check:**
-  - We did not read Leptin and Poguntke's 1979 paper. We rely on how it is quoted in Poguntke's 1992 paper (*Rigidly symmetric L^1-group algebras*, page 189) and in [arXiv:0801.0385](https://arxiv.org/abs/0801.0385).
+  - We did not read Leptin and Poguntke's 1979 paper. We rely on how it is quoted in Poguntke's 1992 paper (*Rigidly symmetric L^1-group algebras*, page 189) and in [arXiv:0801.0385](https://arxiv.org/abs/0801.0385). The GPT-6.3 Astra audit locates it in the 1979 paper as Corollary 3, page 134.
   - M. Göll's thesis on principal algebraic actions of the discrete Heisenberg group (Leiden, 2015): we read its table of contents and searched Chapters 3 and 4 and [arXiv:1312.2469](https://arxiv.org/abs/1312.2469), the article behind Chapter 2. None treats quotients of expansive actions. We could not get Chapter 1, a survey with a section on expansive actions.
   - We did not have access to MathSciNet or zbMATH.
 - **Earlier answers:** We searched on 29 December 2026 and found no earlier answer. We searched the web and arXiv, and went through the titles of the papers since 2017 that OpenAlex lists as citing the two papers above. We searched the text of the closest ones but did not read them in full. OpenAlex's lists can be incomplete. We also searched the repository [unsolved-science](https://github.com/Okidoki9903/unsolved-science) (all branches, and the files of all 4,792 pull requests) and Zenodo (by phrase). That did not cover the titles and comments of the pull requests, Zenodo papers that use other terms, or private and unindexed work.
@@ -27,7 +29,7 @@ Corrections are welcome: please open an issue.
 
 ## How this was made
 
-August Norman directed the project and chose which question to pursue. Claude (Opus 5.6, Anthropic) proposed the question, found the proof, and wrote the paper. The separate session that checked the proof also supplied one step, a direct proof that replaces a citation.
+August Norman directed the project and chose which question to pursue. Claude (Opus 5.6, Anthropic) proposed the question, found the proof, and wrote the paper. The separate session that checked the proof also supplied one step, a direct proof that replaces a citation. August Norman had GPT-6.3 Astra (OpenAI) audit the proof.
 
 ## What is new and what is not
 
