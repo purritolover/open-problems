@@ -10,7 +10,7 @@
 - **Question 3: yes.** This holds for every ratio between 0 and 1, with one constant that works for all X and all ratios.
 - **Question 4: it depends on the weights.** If every weight is at most 1, there is always such a Y within a fixed distance of a·X. If some weight is above 1, there is no such Y in general.
 
-This also answers the first part of Open Problem 4.6 in W. Tang and F. Tang, [arXiv:1908.10024](https://arxiv.org/abs/1908.10024). The second part asks for the best possible distance, which we do not determine.
+This also answers the first part of Open Problem 4.6 in W. Tang and F. Tang, [arXiv:1908.10024](https://arxiv.org/abs/1908.10024). The second part asks for the best possible distance, which we do not determine. As printed, that problem allows Y only n coins, which is impossible for a trivial reason. Their definition (4.6) allows 2n, and we answer that version.
 
 The proof is in [`paper.pdf`](paper.pdf) (7 pages).
 
@@ -18,14 +18,16 @@ The proof is in [`paper.pdf`](paper.pdf) (7 pages).
 
 - **Lean:** not checked.
 - **Human review:** No human mathematician has reviewed the proof, as far as we know.
-- **AI review:** A separate session of the same AI model tried to break the proof and found no error.
+- **AI review:** Two AI checks found no error. Neither is a human review or a Lean check.
+  - A separate session of the model that found the proof (Claude) tried to break it.
+  - A different model, OpenAI's GPT-6.3 Astra, audited the complete proof as it stood at commit [`91320b3`](https://github.com/purritolover/open-problems/commit/91320b3). The only changes to the paper since then are the note on Open Problem 4.6, the explicit constant, and the description of this audit.
 - **Earlier answers:** We searched on 29 December 2026 and found none. We searched the web and went through the papers that OpenAlex lists as citing the two papers above (17 and 86), by title and, where there was one, abstract. OpenAlex's lists can be incomplete, and we did not read most of those papers in full. We did not read the supplement to the published Tang and Tang article.
 
 Corrections are welcome: please open an issue.
 
 ## How this was made
 
-August Norman directed the project and chose which question to pursue. Claude (Opus 5.6, Anthropic) proposed the question, found the proof, and wrote the paper and the scripts.
+August Norman directed the project and chose which question to pursue. Claude (Opus 5.6, Anthropic) proposed the question, found the proof, and wrote the paper and the scripts. August Norman had GPT-6.3 Astra (OpenAI) audit the proof. That audit suggested the note on Open Problem 4.6 and supplied the explicit constant.
 
 ## What is new and what is not
 
@@ -42,7 +44,7 @@ August Norman directed the project and chose which question to pursue. Claude (O
 | `paper.pdf`, `paper.tex` | the paper |
 | `checks/` | scripts that compute the distance between a·X and Y in examples. They support the result but are not part of the proof |
 
-The constant in the proof is very large. The largest distance found in any example is 10/7.
+The constant in the proof is very large (6,400,000,002). The largest distance found in any example is 10/7.
 
 ## How to run the checks
 
