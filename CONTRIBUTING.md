@@ -35,7 +35,7 @@ GitHub refuses files over 100 MB. Large certificates go in a release, with their
 
 - The README names the source of the question and quotes or restates it accurately.
 - Earlier work is credited, and the README gives the date of the last search for an earlier answer.
-- The status says what was checked, by whom or by what, and what was not. "Checked in Lean" is used only when a clean build passes, there is no `sorry`, and the final theorem uses only `propext`, `Classical.choice` and `Quot.sound`.
+- The status says what was checked, by whom or by what, and what was not. "Checked in Lean" is used only when a clean build passes, there is no `sorry`, and the final theorem uses only `propext`, `Classical.choice` and `Quot.sound`. If only part of the result is checked, the README and the main table both say which part.
 - The README says what the AI did and what August Norman did.
 - The commands in the README have been run as written.
 - There are no private notes, email addresses or local file paths in the folder.
