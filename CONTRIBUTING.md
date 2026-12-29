@@ -40,4 +40,16 @@ GitHub refuses files over 100 MB. Large certificates go in a release, with their
 - The commands in the README have been run as written.
 - There are no private notes, email addresses or local file paths in the folder.
 
+### Checks by another AI model
+
+If a different AI model from the one that found the proof has audited the complete proof and found no error, add this to the last column of the main table, after "No" or "Yes": "A separate AI† has checked and validated this proof". The mark stands for the model, and a note directly under the table names it:
+
+| Mark | Model |
+|---|---|
+| † | GPT-6.3 Astra (OpenAI) |
+
+Give each further model its own mark, such as ‡ or \*, and add it to this list and under the table. Use the same mark for the same model in every row. Record the audit in the result's own README, under Status, with the commit that was audited. A second session of the model that found the proof does not get a mark.
+
+### Keeping it up to date
+
 When the status of a result changes, update both its own README and the main table.
