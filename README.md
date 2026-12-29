@@ -7,11 +7,11 @@ Answers to open problems in mathematics, found with AI. Each result comes with i
 | Result | Question | Checked in Lean | Full proof reviewed by a human expert |
 |---|---|---|---|
 | [A two-generated simple group of spread one](https://github.com/purritolover/spread-one-simple-group) | Question 3.3 of [arXiv:2210.09635](https://arxiv.org/abs/2210.09635) (S. Harper) | Yes, the theorem | No |
-| [Unions of congruent stadiums](https://github.com/purritolover/perimeter-area-overlapping-copies) | Question 4.8 of [arXiv:1402.5452](https://arxiv.org/abs/1402.5452) (V. Kiss and Z. Vidnyánszky) | No | No |
+| [Unions of congruent stadiums](https://github.com/purritolover/perimeter-area-overlapping-copies) | Question 4.8 of [arXiv:1402.5452](https://arxiv.org/abs/1402.5452) (V. Kiss and Z. Vidnyánszky) | No | No. A separate AI† has checked and validated this proof |
 | [2-homogeneous colourings of cubic graphs](https://github.com/purritolover/two-homogeneous-cubic) ([paper](https://hexagonmath.org/2612.08707v1)) | Problems 5.1 and 5.2 of [arXiv:2511.02892](https://arxiv.org/abs/2511.02892) (B. Lužar and R. Soták) | Yes, both theorems. An author of the problems says the Lean statements appear to match what they asked, but has not said that they checked the proof | No |
 | [Scaled sums of coin flips](results/scaled-coin-flips/) | Questions 3 and 4 of [arXiv:1607.03036](https://arxiv.org/abs/1607.03036) (S. Ghosh, T. M. Liggett and R. Pemantle) | No | No. A separate AI† has checked and validated this proof |
 
-† GPT-6.3 Astra (OpenAI). See the [record of its audit](results/scaled-coin-flips/README.md#status).
+† GPT-6.3 Astra (OpenAI). Each result's own page records the audit.
 
 The first three have their own repositories. The others are in this one, each in its own folder under `results/`.
 
