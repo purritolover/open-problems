@@ -4,7 +4,7 @@ Answers to open problems in mathematics, found with AI. Each result comes with i
 
 ## Results
 
-| Result | Question | Checked in Lean | Reviewed by a human expert |
+| Result | Question | Checked in Lean | Full proof reviewed by a human expert |
 |---|---|---|---|
 | [A two-generated simple group of spread one](https://github.com/purritolover/spread-one-simple-group) | Question 3.3 of [arXiv:2210.09635](https://arxiv.org/abs/2210.09635) (S. Harper) | Yes, the theorem | No |
 | [Unions of congruent stadiums](https://github.com/purritolover/perimeter-area-overlapping-copies) | Question 4.8 of [arXiv:1402.5452](https://arxiv.org/abs/1402.5452) (V. Kiss and Z. Vidnyánszky) | No | No |
@@ -14,8 +14,8 @@ These three have their own repositories. Later results will be in this one, each
 
 ## What the columns mean
 
-- **Checked in Lean** means that the [Lean](https://lean-lang.org/) proof assistant accepts a complete proof of the stated theorem, with no gaps (`sorry`) and only Lean's three standard axioms. The checks were run within this project. We do not know of anyone outside it who has repeated one. Lean does not check the sentences of a paper, that the formal statement says what was meant, or whether a result is new.
-- **Reviewed by a human expert** means that a mathematician in the field has read the proof and found it correct. "No" means that we know of no such review.
+- **Checked in Lean** means that a computer has verified every step of a complete proof of the theorem, using the [Lean](https://lean-lang.org/) proof assistant. The proof has no gaps (`sorry`) and uses only Lean's three standard axioms. For these results, trusting that the theorem is true does not depend on a human having read the proof. What people can still usefully check is that the Lean statement says what the question asked, and that the result is new. The checks were run within this project, and we do not know of anyone outside it who has repeated one. Where there is also a paper, its sentences are not themselves checked by Lean.
+- **Full proof reviewed by a human expert** means that a mathematician in the field has read the whole proof and found it correct. "No" means that we know of no such review. It does not mean that anyone has found a problem. This matters most for results that are not checked in Lean.
 
 We search for earlier answers before we list a result, but a search can miss one.
 
