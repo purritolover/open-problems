@@ -11,6 +11,7 @@ Answers to open problems in mathematics, found with AI. Each result comes with i
 | [2-homogeneous colourings of cubic graphs](https://github.com/purritolover/two-homogeneous-cubic) ([paper](https://hexagonmath.org/2612.08707v1)) | Problems 5.1 and 5.2 of [arXiv:2511.02892](https://arxiv.org/abs/2511.02892) (B. Lužar and R. Soták) | Yes, both theorems. An author of the problems says the Lean statements appear to match what they asked, but has not said that they checked the proof | No |
 | [Scaled sums of coin flips](results/scaled-coin-flips/) | Questions 3 and 4 of [arXiv:1607.03036](https://arxiv.org/abs/1607.03036) (S. Ghosh, T. M. Liggett and R. Pemantle) | Question 3: yes, for every ratio between 0 and 1. Question 4: not checked | No. A separate AI† has checked and validated this proof |
 | [Quotients of expansive actions of the Heisenberg group](results/heisenberg-expansive-quotients/) | Problem 5.26 of [arXiv:1502.06243](https://arxiv.org/abs/1502.06243) (D. Lind and K. Schmidt) | No | No. A separate AI† has checked and validated this proof |
+| [Splitting the real line into three everywhere isomorphic pieces](results/real-line-three-pieces/) | The Question in Section 1 of [arXiv:2303.11532](https://arxiv.org/abs/2303.11532) (G. Ervin) | Yes, the theorem | No |
 
 † GPT-6.3 Astra (OpenAI). Each result's own page records the audit.
 
@@ -25,7 +26,7 @@ We search for earlier answers before we list a result, but a search can miss one
 
 ## How this is made
 
-August Norman directs the project and chooses which questions to pursue. Claude (Anthropic) finds the proofs and writes the papers, Lean files and scripts. Each result's own page says who did what, including any other AI model that took part.
+August Norman directs the project and chooses which questions, or which kinds of question, to pursue. Claude (Anthropic) finds the proofs and writes the papers, Lean files and scripts. Each result's own page says who did what, including any other AI model that took part.
 
 ## Corrections
 
