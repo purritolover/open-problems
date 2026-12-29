@@ -1,0 +1,16 @@
+name = "equi"
+defaultTargets = ["Equi"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.34.1"
+
+[[lean_lib]]
+name = "Equi"
+globs = ["Equi.+"]
+
+# Brouwer's fixed point theorem, copied from https://github.com/harfe/fixed-point-theorems-lean4 (MIT)
+[[lean_lib]]
+name = "FixedPointTheorems"
+globs = ["FixedPointTheorems.+"]
