@@ -10,6 +10,7 @@ Answers to open problems in mathematics, found with AI. Each result comes with i
 | [Unions of congruent stadiums](https://github.com/purritolover/perimeter-area-overlapping-copies) | Question 4.8 of [arXiv:1402.5452](https://arxiv.org/abs/1402.5452) (V. Kiss and Z. Vidnyánszky) | No | No. A separate AI† has checked and validated this proof |
 | [2-homogeneous colourings of cubic graphs](https://github.com/purritolover/two-homogeneous-cubic) ([paper](https://hexagonmath.org/2612.08707v1)) | Problems 5.1 and 5.2 of [arXiv:2511.02892](https://arxiv.org/abs/2511.02892) (B. Lužar and R. Soták) | Yes, both theorems. An author of the problems says the Lean statements appear to match what they asked, but has not said that they checked the proof | No |
 | [Scaled sums of coin flips](results/scaled-coin-flips/) | Questions 3 and 4 of [arXiv:1607.03036](https://arxiv.org/abs/1607.03036) (S. Ghosh, T. M. Liggett and R. Pemantle) | No | No. A separate AI† has checked and validated this proof |
+| [Quotients of expansive actions of the Heisenberg group](results/heisenberg-expansive-quotients/) | Problem 5.26 of [arXiv:1502.06243](https://arxiv.org/abs/1502.06243) (D. Lind and K. Schmidt) | No | No |
 
 † GPT-6.3 Astra (OpenAI). Each result's own page records the audit.
 
