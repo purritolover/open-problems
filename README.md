@@ -14,6 +14,7 @@ Answers to open problems in mathematics, found with AI. Each result comes with i
 | [Splitting the real line into three everywhere isomorphic pieces](results/real-line-three-pieces/) | The Question in Section 1 of [arXiv:2303.11532](https://arxiv.org/abs/2303.11532) (G. Ervin) | Yes, the theorem | No |
 | [Strongly orthonormal bases do not characterize inner product spaces](results/strongly-orthonormal-bases/) | Conjecture 2.11 of [arXiv:1407.5016](https://arxiv.org/abs/1407.5016) (D. Sain, K. Paul and L. Debnath) | Yes, the theorem | No |
 | [Equidistant points in the l1 sum of two Euclidean spaces](results/equidistant-points-l1-sum/) | A question of R. Karasev, recorded as open in [arXiv:1811.04783](https://arxiv.org/abs/1811.04783) (A. Lin) | Yes, the theorem | No |
+| [Two conjectures on the dihedral angles of simplices](results/simplex-angle-conjectures/) | Conjectures 3.25 and 7.5 of [arXiv:1512.02940](https://arxiv.org/abs/1512.02940) (J. Brandts and A. Cihangir) | Yes, both theorems | No |
 
 † GPT-6.3 Astra (OpenAI). Each result's own page records the audit.
 
