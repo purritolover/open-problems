@@ -16,6 +16,7 @@ Answers to open problems in mathematics, found with AI. Each result comes with i
 | [Equidistant points in the l1 sum of two Euclidean spaces](results/equidistant-points-l1-sum/) | A question of R. Karasev, recorded as open in [arXiv:1811.04783](https://arxiv.org/abs/1811.04783) (A. Lin) | Yes, the theorem | No |
 | [Two conjectures on the dihedral angles of simplices](results/simplex-angle-conjectures/) | Conjectures 3.25 and 7.5 of [arXiv:1512.02940](https://arxiv.org/abs/1512.02940) (J. Brandts and A. Cihangir) | Yes, both theorems | No |
 | [Symmetric and honest tournaments that favour the worst players](results/fair-tournaments/) | Conjecture 4.2 of [arXiv:1803.00823](https://arxiv.org/abs/1803.00823) (P. Hegarty, A. Martinsson and E. Wedin) | Yes, the theorems | No |
+| [Uniform play is not always optimal in semi-restricted Rock, Paper, Scissors](results/semi-restricted-uniform-play/) | Problem 5.2 of [arXiv:2207.11272](https://arxiv.org/abs/2207.11272) (S. Spiro, E. Surya and J. Zeng) | Yes, the theorems | No |
 
 † GPT-6.3 Astra (OpenAI). Each result's own page records the audit.
 
