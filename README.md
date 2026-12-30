@@ -15,6 +15,7 @@ Answers to open problems in mathematics, found with AI. Each result comes with i
 | [Strongly orthonormal bases do not characterize inner product spaces](results/strongly-orthonormal-bases/) | Conjecture 2.11 of [arXiv:1407.5016](https://arxiv.org/abs/1407.5016) (D. Sain, K. Paul and L. Debnath) | Yes, the theorem | No |
 | [Equidistant points in the l1 sum of two Euclidean spaces](results/equidistant-points-l1-sum/) | A question of R. Karasev, recorded as open in [arXiv:1811.04783](https://arxiv.org/abs/1811.04783) (A. Lin) | Yes, the theorem | No |
 | [Two conjectures on the dihedral angles of simplices](results/simplex-angle-conjectures/) | Conjectures 3.25 and 7.5 of [arXiv:1512.02940](https://arxiv.org/abs/1512.02940) (J. Brandts and A. Cihangir) | Yes, both theorems | No |
+| [Symmetric and honest tournaments that favour the worst players](results/fair-tournaments/) | Conjecture 4.2 of [arXiv:1803.00823](https://arxiv.org/abs/1803.00823) (P. Hegarty, A. Martinsson and E. Wedin) | Yes, the theorems | No |
 
 † GPT-6.3 Astra (OpenAI). Each result's own page records the audit.
 
