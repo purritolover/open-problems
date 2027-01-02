@@ -11,7 +11,7 @@ The theorems are at the end of [`Heis/Main.lean`](Heis/Main.lean):
 - `heisenberg_quotients_expansive`: this holds for the discrete Heisenberg group. This is Problem 5.26 of Lind and Schmidt.
 - `quotients_expansive`: it holds for every group Γ with a homomorphism from the product of the Heisenberg group and some Z^k onto a subgroup of finite index.
 
-Lean checks that the proof is correct. It cannot check that the statement says what was meant, so `Statement.lean` is the file to read. Lean says nothing about whether the result is new.
+To see exactly what was proved, read `Statement.lean`.
 
 ## Files
 
