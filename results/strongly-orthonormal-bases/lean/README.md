@@ -11,7 +11,7 @@ The definitions and the conjecture are in [`InnerProd/Statement.lean`](InnerProd
 
 "Smooth" is stated as: the norm is differentiable at every nonzero point. `Nonempty (InnerProductSpace ℝ E)` says that the given norm comes from an inner product.
 
-Lean checks that the proof is correct. It cannot check that the statement says what was meant, so `Statement.lean` is the file to read. Lean says nothing about whether the result is new.
+To see exactly what was proved, read `Statement.lean`.
 
 ## Files
 
