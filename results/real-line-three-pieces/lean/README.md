@@ -11,7 +11,7 @@ The statement is `MainStatement` in [`RealSplit/Statement.lean`](RealSplit/State
 
 The proof is `main` in [`RealSplit/Main.lean`](RealSplit/Main.lean). [`RealSplit/Check.lean`](RealSplit/Check.lean) restates it without any definitions of this project: `ervin_three` is the question as Ervin asked it, for sets A, B, C, and `ervin_n` is the version for n sets.
 
-Lean checks that the proof is correct. It cannot check that the statement says what was meant, so `Statement.lean` and `Check.lean` are the files to read. Lean says nothing about whether the result is new.
+To see exactly what was proved, read `Statement.lean` and `Check.lean`.
 
 ## Files
 
