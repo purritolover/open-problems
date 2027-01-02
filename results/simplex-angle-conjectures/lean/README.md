@@ -11,7 +11,7 @@ The definitions are in [`SimplexAngles/Defs.lean`](SimplexAngles/Defs.lean), whi
 
 Not proved here: Remark 3 of the paper, which says that the bound n − k is attained and that the bound k + 1 fails when 2k < n.
 
-Lean checks that the proofs are correct. It cannot check that the statements say what was meant, so `Defs.lean` and `Main.lean` are the files to read. Lean says nothing about whether the results are new.
+To see exactly what was proved, read `Defs.lean` and `Main.lean`.
 
 ## Files
 
